@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="4dp">
+
+    <TextView
+        android:id="@+id/widget_button"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/widget_gong_bg"
+        android:gravity="center"
+        android:text="@string/widget_gong"
+        android:textAllCaps="true"
+        android:textColor="#1A0F0A"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+</FrameLayout>
