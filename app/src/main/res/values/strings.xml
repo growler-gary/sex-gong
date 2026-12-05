@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sex Gong</string>
+    <string name="widget_description">One-tap ceremonial gong</string>
+    <string name="widget_gong">GONG</string>
+</resources>
